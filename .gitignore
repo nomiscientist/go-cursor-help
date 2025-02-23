@@ -12,7 +12,6 @@ go/
 .cache/
 
 # IDE and editor files
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -40,3 +39,5 @@ coverage.txt
 *~
 *.bak
 *.log
+config.bat
+node_modules
